@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Aneesah Lawrence!
 
-<!--
-**aneesahlawrence/aneesahlawrence** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Psychology & Criminology student at Howard University with a passion for using data to improve public safety, housing policy, and community well-being.
 
-Here are some ideas to get you started:
+My interests include:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Community Violence Intervention
+• Criminal Justice Reform
+• Program Evaluation
+• Data Analytics
+• Public Policy
+• Homelessness Research
+
+Currently Learning
+
+- R
+- SQL
+- Tableau
+- GIS
+
+Tools
+
+- Salesforce
+- SmartCare
+- Excel
+- PowerPoint
+- Canva
+- GitHub
+
+Current Projects
+
+- Chicago Violence Data Dashboard
+- Homelessness Policy Data Analysis
+- Community Violence Intervention Analytics
+
+Connect with me on LinkedIn!
